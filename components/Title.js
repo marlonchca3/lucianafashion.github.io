@@ -27,71 +27,21 @@ function Title() {
         initial="hidden"
         animate="visible"
       >
-        <div className="flex">
-          <motion.h1
-            style={{
-              fontFamily: europaGrotesk.style.fontFamily,
-            }}
-            variants={itemVariants}
-            className="text-9xl drop-shadow-sm"
-          >
-            C
-          </motion.h1>
-          <motion.h1
-            // data-scroll-speed="4"
-            style={{
-              fontFamily: europaGrotesk.style.fontFamily,
-            }}
-            variants={itemVariants}
-            className="text-9xl drop-shadow-sm"
-          >
-            H
-          </motion.h1>
-          <motion.h1
-            style={{
-              fontFamily: europaGrotesk.style.fontFamily,
-            }}
-            variants={itemVariants}
-            className="text-9xl drop-shadow-sm"
-          >
-            I
-          </motion.h1>
-          <motion.h1
-            style={{
-              fontFamily: europaGrotesk.style.fontFamily,
-            }}
-            variants={itemVariants}
-            className="text-9xl drop-shadow-sm"
-          >
-            C
-          </motion.h1>
-          <motion.h1
-            style={{
-              fontFamily: europaGrotesk.style.fontFamily,
-            }}
-            variants={itemVariants}
-            className="text-9xl drop-shadow-sm"
-          >
-            I
-          </motion.h1>
-          <motion.h1
-            style={{
-              fontFamily: europaGrotesk.style.fontFamily,
-            }}
-            variants={itemVariants}
-            className="text-9xl drop-shadow-sm"
-          >
-            T
-          </motion.h1>
-          <motion.h1
-            style={{
-              fontFamily: europaGrotesk.style.fontFamily,
-            }}
-            variants={itemVariants}
-            className="text-9xl drop-shadow-sm"
-          >
-            Y
-          </motion.h1>
+        <div className="flex flex-col items-center md:flex-row">
+          {["LUCIANA", "FASHION"].map((word) => (
+            <span className="flex" key={word}>
+              {Array.from(word).map((letter, index) => (
+                <motion.h1
+                  key={`${word}-${index}`}
+                  style={{ fontFamily: europaGrotesk.style.fontFamily }}
+                  variants={itemVariants}
+                  className="text-6xl drop-shadow-sm sm:text-7xl md:text-9xl"
+                >
+                  {letter}
+                </motion.h1>
+              ))}
+            </span>
+          ))}
         </div>
 
         <motion.h2
@@ -102,7 +52,7 @@ function Title() {
           }}
           className="text-lg capitalize text-body"
         >
-          Inpsire. Create. Believe
+          Inspira. Crea. Cree.
         </motion.h2>
       </motion.div>
     </>

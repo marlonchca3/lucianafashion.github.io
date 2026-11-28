@@ -61,20 +61,18 @@ function NewArrival() {
         ref={ref}
         className="absolute top-0 left-1/2 -translate-x-1/2 translate-y-0 w-[55vw] md:w-[25vw] h-auto flex flex-col justify-center items-center"
       >
-        <Product img={img1} title="Denim" />
-        <Product img={img2} title="Cool Dresses" />
-        <Product img={img3} title="Jackets" />
-        <Product img={img4} title="T-shirt" />
+        <Product img={img1} title="Jeans" />
+        <Product img={img2} title="Vestidos" />
+        <Product img={img3} title="Chaquetas" />
+        <Product img={img4} title="Camisetas" />
       </div>
       <div className="hidden md:absolute md:top-0 md:right-0 md:w-[20%] text-lg font-light p-8 z-11 text-primary">
-        Discover the allure of Chicity's latest collection—a fusion of bold
-        aesthetics and understated elegance. From sleek, tailored essentials to
-        statement pieces that command attention, each garment is a testament to
-        modern chic. <br />Embrace a palette that mirrors the rich hues of the
-        changing seasons, ensuring effortless transitions from day to night. <br />
-        Elevate your style effortlessly with our curated selection that speaks
-        volumes without saying a word.<br />Welcome to a world where fashion meets
-        finesse, courtesy of Chicity's newest collection.
+        Descubre nuestra colección más reciente: una mezcla de diseños actuales
+        y elegancia. Desde prendas esenciales hasta piezas que destacan, cada
+        look está pensado para expresar tu estilo. <br />Encuentra colores y
+        diseños para cada temporada, del día a la noche. <br />
+        Renueva tu guardarropa con nuestra selección y luce tu personalidad.
+        <br />Te damos la bienvenida a las novedades de LUCIANA FASHION.
       </div>
     </section>
   );

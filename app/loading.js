@@ -56,7 +56,7 @@ function Loading() {
           }}
           className="text-9xl text-primary pb-2 ml-1"
         >
-          Chicity
+          LUCIANA FASHION
         </motion.span>
       </Link>
     </div>

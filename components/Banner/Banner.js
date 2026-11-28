@@ -22,7 +22,7 @@ function Banner() {
             whileInView={{ x: "0%" }}
             transition={{ delay: 0.5 }}
           >
-            Dress like you've already made it—
+            Viste como siempre soñaste—
           </motion.span>
         </h1>
         <h1
@@ -37,7 +37,7 @@ function Banner() {
             whileInView={{ x: "0%" }}
             transition={{ delay: 0.6 }}
           >
-            Chicity,
+            LUCIANA FASHION,
           </motion.span>
         </h1>
         <h1
@@ -53,7 +53,7 @@ function Banner() {
             whileInView={{ x: "0%" }}
             transition={{ delay: 0.7 }}
           >
-            where your style is the
+            donde tu estilo es
           </motion.span>
         </h1>
         <h1
@@ -68,7 +68,7 @@ function Banner() {
             whileInView={{ y: "0%" }}
             transition={{ delay: 0.8 }}
           >
-            Signature on the masterpiece of you
+            la firma de tu propia obra maestra
           </motion.span>
         </h1>
         {/* <h1

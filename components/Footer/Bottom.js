@@ -29,7 +29,7 @@ function Bottom() {
             })
           }
         >
-          home
+          inicio
         </li>
         <li
           style={{ padding: "2rem" }}
@@ -42,7 +42,7 @@ function Bottom() {
             })
           }
         >
-          about
+          nosotros
         </li>
         <li
           style={{ padding: "2rem" }}
@@ -55,7 +55,7 @@ function Bottom() {
             })
           }
         >
-          shop
+          colección
         </li>
         <li
           style={{ padding: "2rem" }}
@@ -68,16 +68,16 @@ function Bottom() {
             })
           }
         >
-          new arrival
+          novedades
         </li>
       </ul>
       <div
         className="text-lg flex justify-between items-center md:flex-row flex-col"
         style={{ padding: "0.5rem 0", margin: "2rem 4rem" }}
       >
-        <span className="w-max md:w-auto">&copy; {new Date().getFullYear()}. All Rights Reserved.</span>
+        <span className="w-max md:w-auto">&copy; {new Date().getFullYear()}. Todos los derechos reservados.</span>
         <span className="w-max md:w-auto">
-          Made with &hearts; by{" "}
+          Hecho con &hearts; por{" "}
           <Link
             href={"https://talhasiddique.com"}
             target="_blank"
@@ -87,6 +87,9 @@ function Bottom() {
           </Link>
         </span>
       </div>
+      <p className="text-center text-lg">
+        Galería Mesa Redonda, puesto B123 - Las Malvinas
+      </p>
     </motion.div>
   );
 }

@@ -17,7 +17,7 @@ function Images() {
 
   return (
     <div className="md:w-1/2 absolute md:top-0 top-[0%] right-0">
-      <Image src={img1.src} width={100} height={100} className="w-full h-auto " alt="About us" />
+      <Image src={img1.src} width={100} height={100} className="w-full h-auto " alt="Sobre nosotros" />
       <motion.img
         style={{ y }}
         src={img2.src}

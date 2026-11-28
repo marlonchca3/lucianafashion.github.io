@@ -30,7 +30,7 @@ function NavBar() {
           }}
           onClick={() => setClick(!click)}
         >
-          Menu
+          Menú
         </motion.li>
         <motion.li
           onClick={() =>
@@ -44,7 +44,7 @@ function NavBar() {
           whileHover={{ scale: 1.1, y: -5 }}
           whileTap={{ scale: 0.9, y: 0 }}
         >
-          Home
+          Inicio
         </motion.li>
         <motion.li
           onClick={() =>
@@ -58,7 +58,7 @@ function NavBar() {
           whileHover={{ scale: 1.1, y: -5 }}
           whileTap={{ scale: 0.9, y: 0 }}
         >
-          About
+          Nosotros
         </motion.li>
         <motion.li
           onClick={() =>
@@ -72,7 +72,7 @@ function NavBar() {
           whileHover={{ scale: 1.1, y: -5 }}
           whileTap={{ scale: 0.9, y: 0 }}
         >
-          Shop
+          Colección
         </motion.li>
         <motion.li
           onClick={() =>
@@ -86,7 +86,7 @@ function NavBar() {
           whileHover={{ scale: 1.1, y: -5 }}
           whileTap={{ scale: 0.9, y: 0 }}
         >
-          New Arrival
+          Novedades
         </motion.li>
       </motion.div>
     </motion.div>

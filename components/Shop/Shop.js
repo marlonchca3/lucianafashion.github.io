@@ -58,28 +58,25 @@ function Shop() {
       <Title />
       <div className="w-full md:w-[35%] bg-body text-text min-h-screen z-10 fixed left-0 flex items-center justify-center">
         <p className="text-lg font-light w-[80%]" style={{ margin: "0 auto" }}>
-          Dive into the allure of our latest collection at Chicity. Discover a
-          symphony of chic designs and avant-garde details that redefine
-          contemporary style. From the runway to your wardrobe, each piece is a
-          statement, a brushstroke of sophistication that captures the spirit of
-          the modern fashionista. Elevate your look with Chicity's new
-          collection—a fusion of bold expression and timeless allure.
+          Descubre nuestra colección y encuentra diseños actuales con detalles
+          únicos. Desde prendas para todos los días hasta opciones para ocasiones
+          especiales, cada pieza aporta personalidad y estilo a tu guardarropa.
         </p>
       </div>
       <div
         ref={ref}
         className="relative md:left-[35%] z-10 top-0 min-h-screen w-[400vw] bg-grey flex justify-start items-center pl-0 md:pl-[30%] font-semibold"
       >
-        <Product title={"Man Basics"} img={img1} />
-        <Product title={"Tops"} img={img2} />
-        <Product title={"Sweatshirts"} img={img3} />
-        <Product title={"Ethnic wear"} img={img4} />
-        <Product title={"Blazers"} img={img5} />
-        <Product title={"Suits"} img={img6} />
-        <Product title={"Antiques"} img={img7} />
-        <Product title={"Jewellery"} img={img8} />
-        <Product title={"Watches"} img={img9} />
-        <Product title={"Special Edition"} img={img10} />
+        <Product title={"Básicos para hombre"} img={img1} />
+        <Product title={"Blusas"} img={img2} />
+        <Product title={"Sudaderas"} img={img3} />
+        <Product title={"Ropa étnica"} img={img4} />
+        <Product title={"Sacos"} img={img5} />
+        <Product title={"Trajes"} img={img6} />
+        <Product title={"Accesorios vintage"} img={img7} />
+        <Product title={"Joyería"} img={img8} />
+        <Product title={"Relojes"} img={img9} />
+        <Product title={"Edición especial"} img={img10} />
 
       </div>
     </section>

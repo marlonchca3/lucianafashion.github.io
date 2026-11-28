@@ -5,6 +5,7 @@ import AnimatePresenceProvider from "./animate-presence-provider";
 import Shop from "@/components/Shop/Shop";
 import Banner from "@/components/Banner/Banner";
 import NewArrival from "@/components/NewArrival/NewArrival";
+import KidsCollection from "@/components/KidsCollection/KidsCollection";
 import Footer from "@/components/Footer/Footer";
 
 
@@ -20,6 +21,7 @@ export default function Home() {
             <Shop />
             <Banner />
             <NewArrival />
+            <KidsCollection />
             <Footer />
           </main>
         </AnimatePresenceProvider>

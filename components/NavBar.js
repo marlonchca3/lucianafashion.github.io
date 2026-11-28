@@ -76,6 +76,20 @@ function NavBar() {
         </motion.li>
         <motion.li
           onClick={() =>
+            lenis.scrollTo("#kids", {
+              duration: 2,
+              easing: (t) => (t === 1 ? 1 : 1 - Math.pow(2, -10 * t)),
+              smooth: true,
+            })
+          }
+          className="uppercase text-text"
+          whileHover={{ scale: 1.1, y: -5 }}
+          whileTap={{ scale: 0.9, y: 0 }}
+        >
+          Infantil
+        </motion.li>
+        <motion.li
+          onClick={() =>
             lenis.scrollTo("#new-arrival", {
               duration: 2,
               easing: (t) => (t === 1 ? 1 : 1 - Math.pow(2, -10 * t)),

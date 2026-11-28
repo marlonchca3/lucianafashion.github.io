@@ -70,6 +70,19 @@ function Bottom() {
         >
           novedades
         </li>
+        <li
+          style={{ padding: "2rem" }}
+          className="text-lg uppercase cursor-pointer transition-all hover:scale-110"
+          onClick={() =>
+            lenis.scrollTo("#kids", {
+              duration: 2,
+              easing: (t) => (t === 1 ? 1 : 1 - Math.pow(2, -10 * t)),
+              smooth: true,
+            })
+          }
+        >
+          infantil
+        </li>
       </ul>
       <div
         className="text-lg flex justify-between items-center md:flex-row flex-col"

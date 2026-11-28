@@ -22,27 +22,28 @@ function Shop() {
   const horizontalRef = useRef(null);
 
   useEffect(() => {
-    const pin = gsap.fromTo(
-      ref.current,
-      {
-        translateX: 0,
-      },
-      {
-        translateX: "-300vw",
-        ease: "none",
-        duration: 1,
-        scrollTrigger: {
-          trigger: horizontalRef.current,
-          start: "top top",
-          end: "2000 top",
-          scrub: 1,
-          pin: true,
-        },
-      }
-    );
-
+    const media = gsap.matchMedia();
+    media.add("(min-width: 1024px)", () => {
+      const pin = gsap.fromTo(
+        ref.current,
+        { translateX: 0 },
+        {
+          translateX: "-300vw",
+          ease: "none",
+          duration: 1,
+          scrollTrigger: {
+            trigger: horizontalRef.current,
+            start: "top top",
+            end: "2000 top",
+            scrub: 1,
+            pin: true,
+          },
+        }
+      );
+      return () => pin.kill();
+    });
     return () => {
-      pin.kill();
+      media.revert();
     };
   }, []);
 
@@ -50,14 +51,13 @@ function Shop() {
 
   return (
     <section
-      className="w-full min-h-screen height-auto overflow-hidden flex justify-start items-start relative"
-      style={{ margin: "0 auto" }}
+      className="relative flex w-full flex-col items-stretch overflow-hidden lg:min-h-screen lg:flex-row lg:items-start"
       ref={horizontalRef}
       id="shop"
     >
       <Title />
-      <div className="w-full md:w-[35%] bg-body text-text min-h-screen z-10 fixed left-0 flex items-center justify-center">
-        <p className="text-lg font-light w-[80%]" style={{ margin: "0 auto" }}>
+      <div className="relative z-10 flex w-full items-center justify-center bg-body px-6 py-8 text-text lg:fixed lg:left-0 lg:top-0 lg:min-h-screen lg:w-[35%] lg:px-0 lg:py-0">
+        <p className="w-full max-w-xl text-base font-light sm:text-lg lg:w-[80%]">
           Descubre nuestra colección y encuentra diseños actuales con detalles
           únicos. Desde prendas para todos los días hasta opciones para ocasiones
           especiales, cada pieza aporta personalidad y estilo a tu guardarropa.
@@ -65,7 +65,7 @@ function Shop() {
       </div>
       <div
         ref={ref}
-        className="relative md:left-[35%] z-10 top-0 min-h-screen w-[400vw] bg-grey flex justify-start items-center pl-0 md:pl-[30%] font-semibold"
+        className="relative z-10 grid w-full grid-cols-2 gap-x-4 gap-y-8 bg-grey px-4 py-8 font-semibold sm:gap-x-6 lg:left-[35%] lg:top-0 lg:flex lg:min-h-screen lg:w-[400vw] lg:items-center lg:justify-start lg:pl-[30%] lg:pr-0"
       >
         <Product title={"Básicos para hombre"} img={img1} />
         <Product title={"Blusas"} img={img2} />

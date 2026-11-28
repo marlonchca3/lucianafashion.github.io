@@ -12,12 +12,12 @@ function NavBar() {
       initial={{ y: "-100%" }}
       animate={{ y: "0%" }}
       transition={{ duration: 2, delay: 2 }}
-      className={`absolute z-6 w-screen ${
+      className={`absolute z-50 w-full ${
         click ? "top-0" : "top-[-5rem]"
       } flex items-center justify-center transition-all duration-300 ease-in-out`}
     >
       <motion.div
-        className="relative bg-primary text-text list-none flex items-center justify-around w-full h-20 "
+        className="relative flex min-h-20 w-full flex-wrap items-center justify-center gap-x-2 gap-y-1 bg-primary py-2 text-text md:flex-nowrap md:justify-around md:py-0"
         drag="y"
         dragConstraints={{ top: 0, bottom: 70 }}
         dragElastic={0.05}
@@ -40,7 +40,7 @@ function NavBar() {
               smooth: true,
             })
           }
-          className="uppercase text-text"
+          className="w-[30%] px-1 text-center text-xs uppercase text-text sm:text-sm md:w-auto md:px-0 md:text-base"
           whileHover={{ scale: 1.1, y: -5 }}
           whileTap={{ scale: 0.9, y: 0 }}
         >
@@ -54,7 +54,7 @@ function NavBar() {
               smooth: true,
             })
           }
-          className="uppercase text-text"
+          className="w-[30%] px-1 text-center text-xs uppercase text-text sm:text-sm md:w-auto md:px-0 md:text-base"
           whileHover={{ scale: 1.1, y: -5 }}
           whileTap={{ scale: 0.9, y: 0 }}
         >
@@ -68,7 +68,7 @@ function NavBar() {
               smooth: true,
             })
           }
-          className="uppercase text-text"
+          className="w-[30%] px-1 text-center text-xs uppercase text-text sm:text-sm md:w-auto md:px-0 md:text-base"
           whileHover={{ scale: 1.1, y: -5 }}
           whileTap={{ scale: 0.9, y: 0 }}
         >
@@ -82,7 +82,7 @@ function NavBar() {
               smooth: true,
             })
           }
-          className="uppercase text-text"
+          className="w-[30%] px-1 text-center text-xs uppercase text-text sm:text-sm md:w-auto md:px-0 md:text-base"
           whileHover={{ scale: 1.1, y: -5 }}
           whileTap={{ scale: 0.9, y: 0 }}
         >
@@ -96,7 +96,7 @@ function NavBar() {
               smooth: true,
             })
           }
-          className="uppercase text-text"
+          className="w-[30%] px-1 text-center text-xs uppercase text-text sm:text-sm md:w-auto md:px-0 md:text-base"
           whileHover={{ scale: 1.1, y: -5 }}
           whileTap={{ scale: 0.9, y: 0 }}
         >

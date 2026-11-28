@@ -16,20 +16,26 @@ function Images() {
   const y = useParallax(scrollYProgress, -300);
 
   return (
-    <div className="md:w-1/2 absolute md:top-0 top-[0%] right-0">
-      <Image src={img1.src} width={100} height={100} className="w-full h-auto " alt="Sobre nosotros" />
+    <div className="relative mx-auto mt-8 grid w-full max-w-lg grid-cols-2 items-start gap-4 px-6 lg:absolute lg:right-0 lg:top-0 lg:mt-0 lg:block lg:w-1/2 lg:max-w-none lg:px-0">
+      <Image
+        src={img1}
+        width={img1.width}
+        height={img1.height}
+        className="col-span-2 h-auto w-full lg:col-span-1"
+        alt="Sobre nosotros"
+      />
       <motion.img
         style={{ y }}
         src={img2.src}
-        className="h-auto absolute hidden md:right-[95%] md:bottom-[30%] md:w-[40%]"
-        alt="img2"
+        className="absolute hidden h-auto lg:right-[95%] lg:bottom-[30%] lg:block lg:w-[40%]"
+        alt="Detalle de moda"
       />
       <Image
-        src={img3.src}
-        width={100}
-        height={100}
-        className="h-auto w-[40%] absolute left-[80%] bottom-[30%]"
-        alt="img3"
+        src={img3}
+        width={img3.width}
+        height={img3.height}
+        className="col-span-2 h-auto w-full lg:absolute lg:bottom-[30%] lg:left-[80%] lg:col-span-1 lg:w-[40%]"
+        alt="Prendas de la colección"
       />
     </div>
   );

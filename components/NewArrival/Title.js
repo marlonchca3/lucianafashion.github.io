@@ -1,26 +1,16 @@
 "use client";
 
-import { motion, useScroll, useTransform } from "framer-motion";
-import { europaGrotesk, kaushanScript } from "../CoverVideo";
-import { useRef } from "react";
-
-function useParallax(value, distance) {
-  return useTransform(value, [0, 1], [-distance, distance]);
-}
+import { europaGrotesk } from "../CoverVideo";
 
 function Title() {
-  const ref = useRef(null);
-  const { scrollYProgress } = useScroll({ target: ref });
-  const y = useParallax(scrollYProgress, 300);
-
   return (
-    <div>
-      <motion.h1
-        className="font-semibold absolute  text-body top-0 md:top-4 -left-[15%] md:-left-[10%] z-20 text-6xl md:text-8xl"
-        style={{ fontFamily: europaGrotesk.style.fontFamily, x: y }}
+    <div className="w-full">
+      <h1
+        className="relative z-20 w-full px-4 text-center text-4xl font-semibold text-body sm:text-5xl lg:absolute lg:-left-[10%] lg:top-4 lg:w-auto lg:px-0 lg:text-left lg:text-8xl"
+        style={{ fontFamily: europaGrotesk.style.fontFamily }}
       >
         Novedades
-      </motion.h1>
+      </h1>
     </div>
   );
 }

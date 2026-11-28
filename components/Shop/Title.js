@@ -1,23 +1,13 @@
 "use client";
 
-import { motion, useScroll, useTransform } from "framer-motion";
-import { europaGrotesk, kaushanScript } from "../CoverVideo";
-import { useRef } from "react";
-
-function useParallax(value, distance) {
-  return useTransform(value, [0, 1], [-distance, distance]);
-}
+import { europaGrotesk } from "../CoverVideo";
 
 function Title() {
-  const ref = useRef(null);
-  const { scrollYProgress } = useScroll({ target: ref });
-  const y = useParallax(scrollYProgress, 440);
-
   return (
-    <div>
+    <div className="w-full bg-grey lg:w-auto lg:bg-transparent">
       <h1
-        className="font-semibold absolute top-4 left-[5%] z-20 text-6xl md:text-8xl text-text drop-shadow-md"
-        style={{ fontFamily: europaGrotesk.style.fontFamily, }}
+        className="relative z-20 px-4 py-8 text-center text-4xl font-semibold text-primary sm:text-5xl lg:absolute lg:left-[5%] lg:top-4 lg:px-0 lg:py-0 lg:text-left lg:text-8xl lg:text-text lg:drop-shadow-md"
+        style={{ fontFamily: europaGrotesk.style.fontFamily }}
       >
         Nueva colección
       </h1>

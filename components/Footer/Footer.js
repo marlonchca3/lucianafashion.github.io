@@ -6,13 +6,13 @@ import Bottom from "./Bottom";
 
 function Footer() {
   return (
-    <section className="min-h-screen w-screen flex flex-col justify-center items-center bg-primary text-text relative">
+    <section className="relative flex min-h-[70vh] w-full flex-col items-center justify-center bg-primary px-4 py-16 text-text">
       <div className="flex flex-col justify-center items-center">
         <Link href={"/"}>
           <svg
             className="w-full"
-            width="120px"
-            height="auto"
+            width="80px"
+            height="80px"
             viewBox="0 0 24 24"
             fill="white"
             xmlns="http://www.w3.org/2000/svg"
@@ -29,7 +29,7 @@ function Footer() {
 
         {/* <img src={Logo.src} alt="logo" className="w-[10vw] h-auto" fill="white" /> */}
         <h3
-          className="text-4xl"
+          className="text-center text-2xl sm:text-3xl lg:text-4xl"
           style={{ fontFamily: bonFoyage.style.fontFamily }}
         >
           LUCIANA FASHION

@@ -6,18 +6,17 @@ import { motion } from "framer-motion";
 function Banner() {
   return (
     <div
-      className="min-h-screen w-[80vw] flex justify-center items-center relative"
-      style={{ margin: "0 auto" }}
+      className="relative flex min-h-screen w-full items-center justify-center overflow-hidden px-4 lg:w-[80vw]"
     >
-      <div className=" min-h-screen flex flex-col items-center justify-evenly">
+      <div className="flex min-h-screen w-full flex-col items-center justify-evenly">
         <h1
-          className="text-2xl md:text-7xl text-text whitespace-nowrap uppercase leading-none"
+          className="w-full text-center text-xl uppercase leading-tight text-text sm:text-3xl md:text-4xl lg:text-7xl lg:leading-none"
           style={{
             fontFamily: europaGrotesk.style.fontFamily,
           }}
         >
           <motion.span
-            className="block bg-primary px-4 py-8"
+            className="mx-auto block w-fit max-w-full break-words bg-primary px-3 py-4 sm:px-4 md:py-8"
             initial={{ x: "90%" }}
             whileInView={{ x: "0%" }}
             transition={{ delay: 0.5 }}
@@ -26,13 +25,13 @@ function Banner() {
           </motion.span>
         </h1>
         <h1
-          className="text-2xl md:text-7xl text-text whitespace-nowrap uppercase leading-none"
+          className="w-full text-center text-xl uppercase leading-tight text-text sm:text-3xl md:text-4xl lg:text-7xl lg:leading-none"
           style={{
             fontFamily: europaGrotesk.style.fontFamily,
           }}
         >
           <motion.span
-            className="block bg-primary px-4 py-8"
+            className="mx-auto block w-fit max-w-full break-words bg-primary px-3 py-4 sm:px-4 md:py-8"
             initial={{ x: "-100%" }}
             whileInView={{ x: "0%" }}
             transition={{ delay: 0.6 }}
@@ -41,13 +40,13 @@ function Banner() {
           </motion.span>
         </h1>
         <h1
-          className="text-2xl md:text-7xl text-text whitespace-nowrap uppercase leading-none"
+          className="w-full text-center text-xl uppercase leading-tight text-text sm:text-3xl md:text-4xl lg:text-7xl lg:leading-none"
           style={{
             fontFamily: europaGrotesk.style.fontFamily,
           }}
         >
           <motion.span
-            className="block bg-primary px-4 py-8"
+            className="mx-auto block w-fit max-w-full break-words bg-primary px-3 py-4 sm:px-4 md:py-8"
             initial={{ x: "100%"
             }}
             whileInView={{ x: "0%" }}
@@ -57,13 +56,13 @@ function Banner() {
           </motion.span>
         </h1>
         <h1
-          className="text-2xl md:text-7xl text-text whitespace-nowrap uppercase leading-none"
+          className="w-full text-center text-xl uppercase leading-tight text-text sm:text-3xl md:text-4xl lg:text-7xl lg:leading-none"
           style={{
             fontFamily: europaGrotesk.style.fontFamily,
           }}
         >
           <motion.span
-            className="block bg-primary px-4 py-8"
+            className="mx-auto block w-fit max-w-full break-words bg-primary px-3 py-4 sm:px-4 md:py-8"
             initial={{ y: "-100%" }}
             whileInView={{ y: "0%" }}
             transition={{ delay: 0.8 }}

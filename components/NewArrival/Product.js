@@ -3,23 +3,16 @@ import Image from 'next/image';
 function Product({ img, title = "" }) {
   return (
     <div
-    //   initial={{ filter: "grayscale(100%)" }}
-    //   whileInView={{ filter: "grayscale(0%)" }}
-    //   transition={{ duration: 0.5 }}
-    //   viewport={{ once: false, amount: "all" }}
-      className="flex flex-col items-center justify-center"
-      style={{
-        margin: "5rem 0",
-      }}
+      className="my-4 flex min-w-0 flex-col items-center justify-center lg:my-20"
     >
       <Image
-      width={200}
-      height={200}
-        className="w-full h-auto z-10 cursor-pointer"
-        src={img.src}
+        width={img.width}
+        height={img.height}
+        className="z-10 h-auto w-full cursor-pointer"
+        src={img}
         alt={title}
       />
-      <h2 className="font-medium text-center text-2xl cursor-pointer text-primary">
+      <h2 className="cursor-pointer break-words text-center text-lg font-medium text-primary sm:text-xl lg:text-2xl">
         {title}
       </h2>
     </div>

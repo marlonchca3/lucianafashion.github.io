@@ -6,15 +6,12 @@ function About() {
   return (
     <section
       id="about"
-      className="relative md:min-h-[100vh] min-h-[150vh] md:w-[80vw] flex w-screen"
-      style={{ margin: "0 auto" }}
+      className="relative mx-auto flex w-full flex-col py-12 lg:min-h-screen lg:w-[80vw] lg:flex-row lg:py-0"
     >
-      <div>
+      <div className="relative z-10 w-full lg:w-1/2">
         <Title />
-
         <AboutText />
       </div>
-
       <Images />
     </section>
   );

@@ -3,11 +3,9 @@
 
 
 function AboutText() {
-
   return (
-    // <div>
     <div
-      className="md:w-1/2 w-full text-lg font-normal z-10 sticky md:mt-[10%] mt-[65vh] top-0 md:self-start text-body"
+      className="relative z-10 mt-6 w-full px-6 text-base font-normal text-body sm:text-lg lg:sticky lg:top-0 lg:mt-[10%] lg:self-start lg:px-0"
     >
       Te damos la bienvenida a LUCIANA FASHION, donde el estilo y la calidad se
       encuentran. Nacimos de la pasión por la moda y de nuestro compromiso con
@@ -22,7 +20,6 @@ function AboutText() {
       LUCIANA FASHION: viste a tu manera, siéntete auténtica y destaca con
       confianza.
     </div>
-    // </div>
   );
 }
 
